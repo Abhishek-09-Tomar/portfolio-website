@@ -8,19 +8,24 @@
 
 
     <!-- Title -->
-    <title>Abhishek Tomar | Software Engineer (SWE) | Software Developemnt Engineer (SDE) | Full Stack Software Engineer | Full Stack Developer | System Design Engineer | C++ & DSA | Python</title>
+    <title>Abhishek Tomar | Software Engineer (SWE) | Software Developemnt Engineer (SDE) | Full Stack Software Engineer
+        | Full Stack Developer | System Design Engineer | C++ & DSA | Python</title>
 
     <!-- SEO Meta -->
-    <meta name="description" content="Portfolio of Abhishek Tomar — Software Engineer (SDE 1) skilled in C++, Full Stack Development, DSA, and System Design. Building scalable, high-performance applications, reliable backends, and intelligent user experiences.">
-    <meta name="keywords" content="Abhishek Tomar, Software Engineer, Software Development Engineer, SWE 1, SDE 1, Full Stack Software Engineer, Full Stack Developer, System Design Engineer, C++, DSA, Web Developer, Backend Development, Scalable Systems, Developer Portfolio">
+    <meta name="description"
+        content="Portfolio of Abhishek Tomar — Software Engineer (SDE 1) skilled in C++, Full Stack Development, DSA, and System Design. Building scalable, high-performance applications, reliable backends, and intelligent user experiences.">
+    <meta name="keywords"
+        content="Abhishek Tomar, Abhishek Tomar Portfolio, Abhishek Tomar Portfolio Website, Software Engineer, Software Development Engineer, SWE 1, SDE 1, Full Stack Software Engineer, Full Stack Developer, System Design Engineer, C++, DSA, Web Developer, Backend Development, Scalable Systems, Developer Portfolio">
 
     <!-- Mobile + PWA -->
     <meta name="theme-color" content="#0A0A0A">
     <meta name="apple-mobile-web-app-capable" content="yes">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Abhishek Tomar | Software Engineer (SDE 1) | Full Stack Developer | System Design Engineer">
-    <meta property="og:description" content="C++, DSA, Full Stack Development, and System Design — building scalable, high-performance systems with clean architecture.">
+    <meta property="og:title"
+        content="Abhishek Tomar | Software Engineer (SDE 1) | Full Stack Developer | System Design Engineer">
+    <meta property="og:description"
+        content="C++, DSA, Full Stack Development, and System Design — building scalable, high-performance systems with clean architecture.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://your-portfolio-url.com">
     <meta property="og:image" content="https://your-portfolio-url.com/preview-image.png">
@@ -30,8 +35,10 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Abhishek Tomar | Software Engineer (SDE 1) | Full Stack Developer | System Design Engineer">
-    <meta name="twitter:description" content="C++, DSA, Full Stack Development, System Design — building scalable, high-performance systems with clean architecture.">
+    <meta name="twitter:title"
+        content="Abhishek Tomar | Software Engineer (SDE 1) | Full Stack Developer | System Design Engineer">
+    <meta name="twitter:description"
+        content="C++, DSA, Full Stack Development, System Design — building scalable, high-performance systems with clean architecture.">
     <meta name="twitter:image" content="https://your-portfolio-url.com/preview-image.png">
 
     <!-- Favicon -->
@@ -1049,43 +1056,43 @@
 
         /* Pure background glow */
         #about-container::before {
-          content: "";
-          position: absolute;
+            content: "";
+            position: absolute;
 
-          /* Push glow far behind the image */
-          inset: -40px;
+            /* Push glow far behind the image */
+            inset: -40px;
 
-          border-radius: 50%;
+            border-radius: 50%;
 
-          /* Center-heavy glow, fades BEFORE reaching image edge */
-          background: radial-gradient(
-            circle at center,
-            rgba(255, 200, 120, 0.55), /* soft yellow */
-            rgba(255, 150, 50, 0.45),  /* warm orange */
-            transparent 60%
-          );
+            /* Center-heavy glow, fades BEFORE reaching image edge */
+            background: radial-gradient(circle at center,
+                    rgba(255, 200, 120, 0.55),
+                    /* soft yellow */
+                    rgba(255, 150, 50, 0.45),
+                    /* warm orange */
+                    transparent 60%);
 
-          filter: blur(45px);
-          opacity: 0;
-          transition: opacity 0.35s ease;
+            filter: blur(45px);
+            opacity: 0;
+            transition: opacity 0.35s ease;
 
-          z-index: 0;
-          pointer-events: none;
+            z-index: 0;
+            pointer-events: none;
         }
 
         /* Show glow only on hover */
         #about-container:hover::before {
-          opacity: 1;
+            opacity: 1;
         }
 
         /* Image stays completely clean */
         #about-container img {
-          position: relative;
-          z-index: 1;
-          border-radius: 50%;
-          background: none;
-          box-shadow: none;
-          outline: none;
+            position: relative;
+            z-index: 1;
+            border-radius: 50%;
+            background: none;
+            box-shadow: none;
+            outline: none;
         }
     </style>
 </head>
@@ -1093,18 +1100,52 @@
 <body class="bg-white dark:bg-gray-950 text-gray-800">
 
     <!-- Mobile Menu -->
-    <div id="mobile-menu"
-        class="mobile-menu fixed inset-0 z-50 flex flex-col items-center justify-center p-6 transform -translate-y-full overflow-hidden">
+    <div id="mobile-menu" class="mobile-menu fixed inset-0 z-[9990]
+               flex flex-col items-center justify-center
+               p-6 overflow-hidden
+               transform -translate-y-full
+               transition-transform duration-500 ease-in-out">
         <div
             class="absolute inset-0 bg-gradient-to-r from-pink-500 via-yellow-400 to-purple-600 animate-gradient-move blur-3xl opacity-40 pointer-events-none">
         </div>
         <div class="absolute inset-0 bg-white dark:bg-gray-950 opacity-95 backdrop-blur-md"></div>
 
-        <div class="absolute top-4 right-4 flex items-center space-x-3 z-50">
-            <button id="close-menu-button"
-                class="w-14 h-14 flex items-center justify-center bg-gray-900 dark:bg-white text-white dark:text-gray-900 rounded-full shadow-xl">
-                <i class="fas fa-times text-2xl"></i>
+        <!-- Premium Close Button -->
+        <div class="fixed top-5 right-5 z-[99999]">
+        
+            <button id="close-menu-button" class="group relative
+                       flex items-center justify-center
+                       w-14 h-14
+                       rounded-2xl
+                       bg-black/90 dark:bg-white
+                       backdrop-blur-xl
+                       border border-white/10 dark:border-black/10
+                       shadow-[0_8px_30px_rgba(0,0,0,0.45)]
+                       hover:scale-110
+                       active:scale-95
+                       transition-all duration-300">
+        
+                <!-- Glow -->
+                <span class="absolute inset-0 rounded-2xl
+                             bg-gradient-to-br
+                             from-red-500/20
+                             to-pink-500/20
+                             opacity-0
+                             group-hover:opacity-100
+                             transition duration-300">
+                </span>
+        
+                <!-- Icon -->
+                <i class="fa-solid fa-xmark
+                          text-3xl
+                          text-white dark:text-black
+                          relative z-10
+                          group-hover:rotate-90
+                          transition-all duration-300">
+                </i>
+        
             </button>
+        
         </div>
 
         <nav class="flex flex-col items-center space-y-6 relative z-10">
@@ -1132,7 +1173,7 @@
             </p>
             <button id="close-resume-modal"
                 class="px-6 py-3 bg-gradient-to-r from-pink-500 via-yellow-400 to-purple-600 text-white font-semibold rounded-full shadow-lg hover:shadow-2xl hover:scale-105 active:scale-95 transition duration-300 ease-out focus:outline-none relative overflow-hidden">
-                <span class="relative z-10">I Appreciate You 😊 Abhishek</span>
+                <span class="relative z-10">Thank You 😊 Abhishek</span>
                 <span
                     class="absolute inset-0 bg-gradient-to-r from-yellow-400 via-pink-500 to-purple-600 opacity-0 hover:opacity-30 rounded-full blur-lg transition duration-500 ease-out"></span>
             </button>
@@ -1204,7 +1245,9 @@
                     </h2>
 
                     <p class="text-gray-600 mb-8 max-w-lg">
-                        I build scalable, high-performance applications using <span class="font-semibold">C++, DSA, Full Stack Development</span>, and modern <span class="font-semibold">System Design</span> principles — from reliable backend architectures to intelligent, user-focused experiences.
+                        I build scalable, high-performance applications using <span class="font-semibold">C++, DSA, Full
+                            Stack Development</span>, and modern <span class="font-semibold">System Design</span>
+                        principles — from reliable backend architectures to intelligent, user-focused experiences.
                     </p>
 
                     <div class="flex space-x-4 mb-10">
@@ -1222,24 +1265,18 @@
 
                 <div class="space-y-6 flex flex-col items-center">
 
-                <!-- LeetCode Card -->
-                <div class="glow-card transition-transform duration-300 hover:-translate-y-1 max-w-md w-full">
-                <img
-                  src="https://leetcard.jacoblin.cool/Abhishek_Tomar_99?theme=dark&font=Fira%20Code"
-                  class="w-full rounded-xl shadow-lg"
-                  alt="LeetCode Stats"
-                />
-              </div>
+                    <!-- LeetCode Card -->
+                    <div class="glow-card transition-transform duration-300 hover:-translate-y-1 max-w-md w-full">
+                        <img src="https://leetcard.jacoblin.cool/Abhishek_Tomar_99?theme=dark&font=Fira%20Code"
+                            class="w-full rounded-xl shadow-lg" alt="LeetCode Stats" />
+                    </div>
 
-              <!-- Codeforces Card -->
-              <div class="glow-card transition-transform duration-300 hover:-translate-y-1 max-w-md w-full">
-                <img
-                  src="https://codeforces-readme-stats.vercel.app/api/card?username=Abhishek_Tomar&theme=dark"
-                  class="w-full rounded-xl shadow-lg"
-                  alt="Codeforces Stats"
-                />
-              </div>
-            </div>
+                    <!-- Codeforces Card -->
+                    <div class="glow-card transition-transform duration-300 hover:-translate-y-1 max-w-md w-full">
+                        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Abhishek_Tomar&theme=dark"
+                            class="w-full rounded-xl shadow-lg" alt="Codeforces Stats" />
+                    </div>
+                </div>
 
 
                 <!-- Profile Image (Static) -->
@@ -1268,36 +1305,54 @@
                 </h2>
                 <div class="w-20 h-1 gradient-bg mx-auto mb-8"></div>
                 <p class="text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-                    I build secure, intelligent, and user-centric digital systems by combining full-stack engineering, scalable architecture, and modern AI. 
-                    I turn complex challenges into clean, high-performance, intuitive solutions — blending deep technical expertise with thoughtful design to
+                    I build secure, intelligent, and user-centric digital systems by combining full-stack engineering,
+                    scalable architecture, and modern AI.
+                    I turn complex challenges into clean, high-performance, intuitive solutions — blending deep
+                    technical expertise with thoughtful design to
                     create reliable, future-ready software.
                 </p>
             </div>
 
             <div class="flex flex-col md:flex-row items-center animated-section">
 
-                <!-- Profile Image (Static) -->
+                <!-- Profile Image -->
                 <div class="md:w-1/2 mb-10 md:mb-0 flex justify-center">
-                    <div class="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96" id="about-container">
-                        <div
-                            class="absolute inset-0 rounded-full p-[4px] bg-gradient-to-r from-pink-500 via-yellow-400 to-purple-600">
-                            <div
-                                class="relative w-full h-full bg-white dark:bg-gray-900 rounded-full overflow-hidden flex items-center justify-center">
-                                <img src="abhishek.jpg" alt="Tomar" id="about-image"
-                                    class="w-full h-full object-cover rounded-full">
+
+                    <div class="relative group w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96">
+
+                        <!-- Outer Border -->
+                        <div class="absolute inset-0 rounded-full p-[4px] 
+                   bg-black dark:bg-black
+                   transition duration-500 group-hover:scale-[1.02]">
+
+                            <!-- Inner Circle -->
+                            <div class="w-full h-full rounded-full overflow-hidden
+                       bg-red-900 dark:bg-black
+                       shadow-xl">
+
+                                <!-- Profile Image -->
+                                <img src="abhishek.jpg" alt="Abhishek Tomar" loading="lazy" class="w-full h-full object-cover
+                           transition duration-500 group-hover:scale-105 border-black-300">
+
                             </div>
                         </div>
+
                     </div>
+
                 </div>
 
                 <!-- About Content -->
                 <div class="md:w-1/2 md:pl-12">
                     <h3 class="text-2xl font-bold mb-4">Who Am I</h3>
                     <p class="text-gray-600 dark:text-gray-300 mb-6">
-                        I’m Abhishek Tomar, a Full-Stack Software Engineer focused on building secure, scalable, and high-performance web applications integrated
-                        with advanced AI. I specialize in crafting end-to-end digital systems — from intuitive, accessible frontends to robust, fault-tolerant backend
-                        architectures. With expertise in modern frameworks, machine learning workflows, cloud engineering, and agentic AI systems, 
-                        I design solutions that are fast, reliable, and built for real-world impact. My work blends engineering precision with product thinking,
+                        I’m Abhishek Tomar, a Full-Stack Software Engineer focused on building secure, scalable, and
+                        high-performance web applications integrated
+                        with advanced AI. I specialize in crafting end-to-end digital systems — from intuitive,
+                        accessible frontends to robust, fault-tolerant backend
+                        architectures. With expertise in modern frameworks, machine learning workflows, cloud
+                        engineering, and agentic AI systems,
+                        I design solutions that are fast, reliable, and built for real-world impact. My work blends
+                        engineering precision with product thinking,
                         enabling me to turn complex challenges into seamless, future-ready experiences.
                     </p>
 
@@ -1837,7 +1892,7 @@
                                     </div>
                                     <div class="flex flex-col sm:flex-row sm:justify-between gap-2 mt-4">
                                         <a href="#" class="text-sm gradient-text font-medium">Live Demo</a>
-                                        <a href="https://github.com/Abhishek-09-Tomar/Data-Science-with-AI-and-ML.git"
+                                        <a href="https://github.com/Abhishek-09-Tomar/data-science-with-ai-ml"
                                             target="_blank" class="text-sm gradient-text font-medium">Source
                                             Code</a>
                                     </div>
@@ -1878,7 +1933,7 @@
                                     </div>
                                     <div class="flex flex-col sm:flex-row sm:justify-between gap-2 mt-4">
                                         <a href="#" class="text-sm gradient-text font-medium">Live Demo</a>
-                                        <a href="https://github.com/Abhishek-09-Tomar/Data-Science-with-AI-and-ML.git"
+                                        <a href="https://github.com/Abhishek-09-Tomar/data-science-with-ai-ml"
                                             target="_blank" class="text-sm gradient-text font-medium">Source
                                             Code</a>
                                     </div>
@@ -1924,7 +1979,7 @@
                                     </div>
                                     <div class="flex flex-col sm:flex-row sm:justify-between gap-2 mt-4">
                                         <a href="#" class="text-sm gradient-text font-medium">Live Demo</a>
-                                        <a href="https://github.com/Abhishek-09-Tomar/Data-Science-with-AI-and-ML.git"
+                                        <a href="https://github.com/Abhishek-09-Tomar/data-science-with-ai-ml"
                                             target="_blank" class="text-sm gradient-text font-medium">Source
                                             Code</a>
                                     </div>
@@ -1932,47 +1987,79 @@
                             </div>
                         </div>
 
-                        <!-- Library Management System -->
+                        <!-- Mini LinkedIn -->
                         <div
-                            class="relative project-card bg-yellow-50 rounded-lg shadow-md p-[3px] hover:scale-105 transition duration-500 group h-full">
+                            class="relative project-card bg-blue-50 rounded-lg shadow-md p-[3px] hover:scale-105 transition duration-500 group h-full">
+
+                            <!-- Gradient Border -->
                             <div
-                                class="absolute inset-0 rounded-lg p-[2px] bg-gradient-to-r from-pink-500 via-yellow-400 to-purple-600">
+                                class="absolute inset-0 rounded-lg p-[2px] bg-gradient-to-r from-cyan-500 via-blue-500 to-indigo-600">
                             </div>
+
+                            <!-- Card Content -->
                             <div class="relative bg-white rounded-lg overflow-hidden shadow-md flex flex-col h-full">
+
+                                <!-- Project Image -->
                                 <div class="relative overflow-hidden h-48">
-                                    <img src="LibraryManagementSystem.jpg" alt="Library Management System using Java"
-                                        class="w-full h-full object-cover transition duration-500 group-hover:scale-105">
+                                    <img src="Mini-linkedIn.png" alt="Mini LinkedIn Project"
+                                        class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
                                 </div>
+
+                                <!-- Project Details -->
                                 <div class="p-6 flex flex-col justify-between flex-1">
+
                                     <div>
+
+                                        <!-- Tech Stack -->
                                         <div class="flex flex-wrap gap-2 mb-3">
-                                            <span class="text-sm px-2 py-1 bg-red-100 text-red-800 rounded">Java</span>
                                             <span
-                                                class="text-sm px-2 py-1 bg-yellow-100 text-yellow-800 rounded">Maven</span>
+                                                class="text-sm px-2 py-1 bg-green-100 text-green-800 rounded">MongoDB</span>
+
                                             <span
-                                                class="text-sm px-2 py-1 bg-blue-100 text-blue-800 rounded">MySQL</span>
+                                                class="text-sm px-2 py-1 bg-gray-100 text-gray-800 rounded">Express.js</span>
+
                                             <span
-                                                class="text-sm px-2 py-1 bg-indigo-100 text-indigo-800 rounded">HTML/CSS/JS</span>
+                                                class="text-sm px-2 py-1 bg-blue-100 text-blue-800 rounded">React.js</span>
+
+                                            <span
+                                                class="text-sm px-2 py-1 bg-yellow-100 text-yellow-800 rounded">Node.js</span>
+
+                                            <span class="text-sm px-2 py-1 bg-red-100 text-red-800 rounded">JWT
+                                                Auth</span>
                                         </div>
-                                        <h3 class="text-xl font-bold mb-2">Library Management System</h3>
+
+                                        <!-- Title -->
+                                        <h3 class="text-xl font-bold mb-2">
+                                            Mini LinkedIn
+                                        </h3>
+
+                                        <!-- Description -->
                                         <p class="text-gray-600 mb-4">
-                                            A full-stack Java-based Library Management System integrating a
-                                            responsive
-                                            frontend
-                                            (HTML, CSS, JS, Bootstrap) with secure MySQL backend and Maven for
-                                            build
-                                            automation.
-                                            Includes features like user login, book/member management, and
-                                            insightful
-                                            reports.
+                                            A full-stack social networking platform built using the MERN stack where
+                                            users can create profiles,
+                                            share posts, follow other users, and interact through likes and comments.
+                                            Implements JWT-based
+                                            authentication, RESTful APIs, and scalable backend architecture to
+                                            demonstrate modern full-stack
+                                            development skills.
                                         </p>
+
                                     </div>
+
+                                    <!-- Links -->
                                     <div class="flex flex-col sm:flex-row sm:justify-between gap-2 mt-4">
-                                        <a href="#" class="text-sm gradient-text font-medium">Live Demo</a>
-                                        <a href="https://github.com/Abhishek-09-Tomar/Library-Mangement-System-Using-Java.git"
-                                            target="_blank" class="text-sm gradient-text font-medium">Source
-                                            Code</a>
+
+                                        <a href="#" class="text-sm gradient-text font-medium hover:underline">
+                                            Live Demo
+                                        </a>
+
+                                        <a href="https://github.com/Abhishek-09-Tomar/mini-linkedin" target="_blank"
+                                            class="text-sm gradient-text font-medium hover:underline">
+                                            Source Code
+                                        </a>
+
                                     </div>
+
                                 </div>
                             </div>
                         </div>
@@ -2695,21 +2782,5 @@
                 });
             </script>
 </body>
+
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
